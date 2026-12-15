@@ -11,7 +11,8 @@ jobs:
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
       - name: Test and assemble
-        run: ./gradlew testDebugUnitTest assembleDebug
+         run: |
+       for i in 1 2 3 4; do ./gradlew testDebugUnitTest assembleDebug && exit 0; echo "Retry $i after a Maven rate limit"; sleep 60; done; exit 1
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
       - uses: actions/upload-artifact@v4
