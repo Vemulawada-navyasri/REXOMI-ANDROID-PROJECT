@@ -1,3 +1,4 @@
 # Copy these lines into local.properties (which is git-ignored).
 # sdk.dir is written automatically by Android Studio.
-TMDB_API_KEY=paste_your_tmdb_api_key_or_read_access_token_here
+sdk.dir=D\:\\Android
+TMDB_API_KEY=eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyNTc1YTI5ZjAzNWI1NDIxZTg0NDY0NzJkZTI5YjQyZSIsIm5iZiI6MTc5NjAyMDM0Ni4zODMwMDAxLCJzdWIiOiI2YjBkMTg3YTE3NWE5N2Q1Yjg5YmI4ZWQiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.En-r66BT3zuhwk-sz2OIelHb9D0bdrAGgckrQwT3KAI

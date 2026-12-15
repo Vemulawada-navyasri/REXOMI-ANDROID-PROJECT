@@ -48,7 +48,8 @@ class TmdbClient(private val apiKey: String) {
             synchronized(cache) { cache[url] = Entry(body, System.currentTimeMillis()) }
             return json
         } catch (e: IOException) {
-            throw TmdbException("Could not reach TMDB. Check the network connection and try again.", e)
+            val detail = "${e.javaClass.simpleName}: ${e.message.orEmpty().take(90)}"
+            throw TmdbException("Could not reach TMDB. Check the network connection and try again. ($detail)", e)
         } catch (e: JSONException) {
             throw TmdbException("TMDB sent a response that could not be read.", e)
         } finally {
